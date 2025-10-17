@@ -1,0 +1,1 @@
+export { default } from "file:///home/projects/nuxt-starter-nqukadhi/node_modules/.pnpm/@nuxt+vite-builder@3.19.3_vue@3.5.22/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
